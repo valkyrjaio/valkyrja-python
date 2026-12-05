@@ -13,4 +13,4 @@ class ValkyrjaInfo:
     """Package version metadata, updated by the release workflow."""
 
     VERSION: Final[str] = "26.0.33"
-    VERSION_BUILD_DATE_TIME: Final[str] = "December 4 2026 13:37:36 MST"
+    VERSION_BUILD_DATE_TIME: Final[str] = "December 5 2026 13:14:43 MST"
