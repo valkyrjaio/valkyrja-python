@@ -1,6 +1,14 @@
 # Release Notes for 26.x
 
-## [Unreleased](https://github.com/valkyrjaio/project-template-python/compare/v26.0.32...26.x)
+## [Unreleased](https://github.com/valkyrjaio/project-template-python/compare/v26.0.33...26.x)
+
+## [v26.0.33](https://github.com/valkyrjaio/project-template-python/compare/v26.0.32...v26.0.33) - 2026-12-07
+
+* [Workflow] ci: Update .github workflow refs to v26.26.6 by [@valkyrja-volundr](https://github.com/valkyrja-volundr)[bot] in https://github.com/valkyrjaio/valkyrja-python/pull/116
+* [Workflow] ci: Update .github workflow refs to v26.26.7 by [@valkyrja-volundr](https://github.com/valkyrja-volundr)[bot] in https://github.com/valkyrjaio/valkyrja-python/pull/117
+* [ImportLinter] ci: Add an import-linter contract by [@MelechMizrachi](https://github.com/MelechMizrachi) in https://github.com/valkyrjaio/valkyrja-python/pull/118
+* [Dependency] build: Update Python dependencies by [@valkyrja-volundr](https://github.com/valkyrja-volundr)[bot] in https://github.com/valkyrjaio/valkyrja-python/pull/115
+* [Workflow] ci: Update .github workflow refs to v26.26.8 by [@valkyrja-volundr](https://github.com/valkyrja-volundr)[bot] in https://github.com/valkyrjaio/valkyrja-python/pull/119
 
 ## [v26.0.32](https://github.com/valkyrjaio/project-template-python/compare/v26.0.31...v26.0.32) - 2026-11-05
 
