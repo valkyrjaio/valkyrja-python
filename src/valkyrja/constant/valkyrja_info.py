@@ -12,5 +12,5 @@ from typing import Final
 class ValkyrjaInfo:
     """Package version metadata, updated by the release workflow."""
 
-    VERSION: Final[str] = "26.0.33"
-    VERSION_BUILD_DATE_TIME: Final[str] = "December 7 2026 15:36:33 MST"
+    VERSION: Final[str] = "26.0.34"
+    VERSION_BUILD_DATE_TIME: Final[str] = "December 8 2026 16:25:26 MST"
