@@ -29,11 +29,11 @@ wheels = [
 
 [[package]]
 name = "valkyrja-ci-ruff"
-version = "26.0.38"
+version = "26.0.39"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/93/d8/9b8e66cef5d1818560e8e7fbb4ff71462c10afd0dacc4071f9f9e60f0580/valkyrja_ci_ruff-26.0.38.tar.gz", hash = "sha256:931c0f3bd2897f10a2f76a3aed407a88e942edf4274a661e8d488bea8eedc610", size = 63085, upload-time = "2026-12-10T01:19:37.544Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/9b/71/85178600ddbe51818ac653bf5131278cb1ee527bfaaa7300dcac78fa8d11/valkyrja_ci_ruff-26.0.39.tar.gz", hash = "sha256:75008b995c53792f0be08c71dcea6ec9bd986ea128ebf552e2959cf1c8bb8dfd", size = 63114, upload-time = "2026-12-12T04:02:01.391Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/93/ce/9793b7de173b793a809c04f76d7ceefd7786da13684da623a516b6837b1f/valkyrja_ci_ruff-26.0.38-py3-none-any.whl", hash = "sha256:3002e8354d9ba264a11f53a351cfde281bc1f7b8c4bf008645bfe3facc0673d9", size = 15092, upload-time = "2026-12-10T01:19:36.475Z" },
+    { url = "https://files.pythonhosted.org/packages/5d/83/a53b352d0c7d6b6f759f86e5149f63e73a579f53c756560b8f3488640f9f/valkyrja_ci_ruff-26.0.39-py3-none-any.whl", hash = "sha256:4c643433f842479633e467cdbf29cdcb97f13b4092b3df595f7531d999317f25", size = 15093, upload-time = "2026-12-12T04:02:00.276Z" },
 ]
 
 [[package]]
@@ -48,5 +48,5 @@ dependencies = [
 [package.metadata]
 requires-dist = [
     { name = "ruff", specifier = ">=0.16.10,<0.17" },
-    { name = "valkyrja-ci-ruff", specifier = ">=26.0.38,<27" },
+    { name = "valkyrja-ci-ruff", specifier = ">=26.0.39,<27" },
 ]
