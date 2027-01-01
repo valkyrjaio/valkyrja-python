@@ -63,7 +63,7 @@ sequence = [
     { ref = "pytest-coverage" },
 ]
 
-# mutmut reads its configuration from this file only, and runs the tests in a copy of the project
+# mutmut cannot read a configuration below `.github/ci`. It runs the tests in a copy of the project
 # below `mutants`.
 [tool.mutmut]
 source_paths = ["src/"]

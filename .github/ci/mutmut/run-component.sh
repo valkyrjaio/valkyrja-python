@@ -32,7 +32,7 @@ component="${1:?Usage: run-component.sh <component>}"
 mutmut_dir="$(cd "$(dirname "$0")" && pwd)"
 root="$(cd "$mutmut_dir/../../.." && pwd)"
 
-if [[ ! -d "$root/src/valkyrja/$component" ]]; then
+if [[ ! "$component" =~ ^[a-z_]+$ || ! -d "$root/src/valkyrja/$component" ]]; then
   echo "$component is not a component of src/valkyrja."
   exit 1
 fi
