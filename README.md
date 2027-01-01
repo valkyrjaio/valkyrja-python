@@ -4,13 +4,14 @@
 
 # Valkyrja
 
-[Valkyrja][Valkyrja url] is a Python framework for web and console applications.
+[Valkyrja][Valkyrja url] is a fast, light and robust Python framework for web,
+console, gRPC and queue applications.
 
 Valkyrja (pronounced "Valk-ear-ya") is the Old Norse spelling for Valkyrie, a
 mythical creature that would guide warriors to Valhalla (the afterlife and a
 better place) after death. In a similar sense, the Valkyrja framework guides
-your application to be in a better state. Fast, light, and robust, Valkyrja
-does the heavy lifting so you can focus on your application.
+your application to be in a better state. Valkyrja does the heavy lifting so you
+can focus on your application.
 
 <p>
     <a href="https://pypi.org/project/valkyrja/"><img src="https://img.shields.io/pypi/v/valkyrja.svg" alt="Latest Version on PyPI"></a>

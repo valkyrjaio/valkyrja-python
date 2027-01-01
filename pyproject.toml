@@ -1,7 +1,7 @@
 [project]
 name = "valkyrja"
 version = "26.0.38"
-description = "Valkyrja is a fast, light, and robust Python framework for web and console applications"
+description = "Valkyrja is a fast, light and robust Python framework for web, console, gRPC and queue applications"
 readme = "README.md"
 license = "MIT"
 license-files = ["LICENSE.md"]
