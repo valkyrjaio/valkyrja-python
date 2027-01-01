@@ -2,11 +2,16 @@
 name = "valkyrja-python-ci-mypy"
 version = "0.0.0"
 requires-python = ">=3.14"
-dependencies = ["mypy>=2.5.0,<3"]
+# mypy checks `tests` too, so it resolves what the tests import.
+dependencies = ["mypy>=2.5.0,<3", "pytest>=9.2.0,<10", "valkyrja-ci-forseti"]
 
 [tool.uv]
 # Environment-only project: install the tool, never build this directory.
 package = false
+
+# The checks of `parity.json` come from the test vector harness.
+[tool.uv.sources]
+valkyrja-ci-forseti = { git = "https://github.com/valkyrjaio/ci-forseti-python.git", rev = "7662469906f32990bc2d8b1c4d5a0b3531cf2849" }
 
 [tool.mypy]
 python_version = "3.14"
