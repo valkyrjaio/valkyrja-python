@@ -23,6 +23,9 @@ coverage.xml
 # Build output
 /dist
 
+# Mutation tests
+/mutants
+
 # Environment
 .env
 .env.local
