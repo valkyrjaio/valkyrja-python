@@ -34,7 +34,8 @@ jobs:
           {"name": "mypy",           "directory": ".github/ci/mypy"},
           {"name": "Bandit",         "directory": ".github/ci/bandit"},
           {"name": "import-linter",  "directory": ".github/ci/importlinter"},
-          {"name": "pytest",         "directory": ".github/ci/pytest"}
+          {"name": "pytest",         "directory": ".github/ci/pytest"},
+          {"name": "mutmut",         "directory": ".github/ci/mutmut"}
         ]
       info-file-path: src/valkyrja/constant/valkyrja_info.py
       info-file-name: ValkyrjaInfo

@@ -45,6 +45,7 @@ mypy = "uv run -q --project .github/ci/mypy mypy --config-file .github/ci/mypy/p
 bandit = "uv run -q --project .github/ci/bandit bandit -c .github/ci/bandit/pyproject.toml -r src"
 pytest = "uv run -q --project .github/ci/pytest pytest -c .github/ci/pytest/pyproject.toml tests"
 pytest-coverage = "uv run -q --project .github/ci/pytest pytest -c .github/ci/pytest/pyproject.toml --cov-config .github/ci/pytest/pyproject.toml --cov=src/valkyrja --cov-branch --cov-report=term-missing --cov-fail-under=100 tests"
+mutmut = ".github/ci/mutmut/run-component.sh"
 
 [tool.poe.tasks.import-linter]
 cmd = "uv run -q --project .github/ci/importlinter lint-imports --config .github/ci/importlinter/pyproject.toml"
@@ -61,3 +62,11 @@ sequence = [
     { ref = "bandit" },
     { ref = "pytest-coverage" },
 ]
+
+# mutmut cannot read a configuration below `.github/ci`. It runs the tests in a copy of the project
+# below `mutants`.
+[tool.mutmut]
+source_paths = ["src/"]
+pytest_add_cli_args = ["-c", ".github/ci/pytest/pyproject.toml"]
+pytest_add_cli_args_test_selection = ["tests"]
+also_copy = [".github/ci/pytest"]
