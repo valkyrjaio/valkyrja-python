@@ -69,4 +69,4 @@ sequence = [
 source_paths = ["src/"]
 pytest_add_cli_args = ["-c", ".github/ci/pytest/pyproject.toml"]
 pytest_add_cli_args_test_selection = ["tests"]
-also_copy = [".github/ci/pytest"]
+also_copy = [".github/ci/pytest", "parity.json"]

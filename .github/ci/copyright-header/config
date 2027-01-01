@@ -25,6 +25,9 @@ EXCLUDED=(
     '*.gitignore'
     '*.python-version'
 
+    # JSON has no comment syntax.
+    'parity.json'
+
     # An empty placeholder that keeps an empty directory in git. The file holds
     # no content at all.
     '*.gitkeep'
