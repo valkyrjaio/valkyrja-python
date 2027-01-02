@@ -10,7 +10,7 @@ package = false
 
 # The checks of `parity.json` come from the test vector harness.
 [tool.uv.sources]
-valkyrja-ci-forseti = { git = "https://github.com/valkyrjaio/ci-forseti-python.git", rev = "7662469906f32990bc2d8b1c4d5a0b3531cf2849" }
+valkyrja-ci-forseti = { git = "https://github.com/valkyrjaio/ci-forseti-python.git", rev = "6885d81f39c05d6c5eebe74ef0c4244d73e74572" }
 
 # Paths are relative to this config file's directory (the pytest rootdir when
 # invoked with `-c`), hence the `../../../` back to the repo root. Coverage

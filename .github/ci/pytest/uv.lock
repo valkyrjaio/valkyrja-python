@@ -157,7 +157,10 @@ wheels = [
 [[package]]
 name = "valkyrja-ci-forseti"
 version = "27.0.0"
-source = { git = "https://github.com/valkyrjaio/ci-forseti-python.git?rev=7662469906f32990bc2d8b1c4d5a0b3531cf2849#7662469906f32990bc2d8b1c4d5a0b3531cf2849" }
+source = { git = "https://github.com/valkyrjaio/ci-forseti-python.git?rev=6885d81f39c05d6c5eebe74ef0c4244d73e74572#6885d81f39c05d6c5eebe74ef0c4244d73e74572" }
+dependencies = [
+    { name = "pytest" },
+]
 
 [[package]]
 name = "valkyrja-python-ci-pytest"
@@ -175,5 +178,5 @@ requires-dist = [
     { name = "coverage", specifier = ">=7.18.1,<8" },
     { name = "pytest", specifier = ">=9.2.0,<10" },
     { name = "pytest-cov", specifier = ">=7.1.0,<8" },
-    { name = "valkyrja-ci-forseti", git = "https://github.com/valkyrjaio/ci-forseti-python.git?rev=7662469906f32990bc2d8b1c4d5a0b3531cf2849" },
+    { name = "valkyrja-ci-forseti", git = "https://github.com/valkyrjaio/ci-forseti-python.git?rev=6885d81f39c05d6c5eebe74ef0c4244d73e74572" },
 ]
